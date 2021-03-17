@@ -27,5 +27,5 @@ The game has a similar task to my first and second prototype. However, the stori
 * What kind of task would you enjoy doing in this type of environment?
 * How did you feel when you were playing this game?
 
-
+### Let me know if there's any issues on Discord!
 
