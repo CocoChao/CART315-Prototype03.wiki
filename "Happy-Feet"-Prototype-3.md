@@ -1,7 +1,7 @@
 # Prototype 3 - Design Journal
 
 ## Inspiration & Question
-The game consists of a similar task to my first and second prototype. However, they are all built in different context and environment. I wanted to experiment and learn about Unity UI elements, because I did not implement them in my first two prototype. The question I want to address is: Did implementing more UI features enhanced the player's experience?
+The game consists of a similar task to my first and second prototype. However, the stories have different context and environment. I wanted to experiment and learn about Unity UI elements, because I did not implement them in my first two prototype. The question I want to address is: Did implementing more UI features enhanced the player's experience?
 
 ## Implemented Features
 * Press Spacebar to jump
