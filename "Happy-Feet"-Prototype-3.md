@@ -23,9 +23,9 @@ The game consists of a similar task to my first and second prototype. However, t
 * How difficult is the game? 
 * How would your story go, if you could come up with your own narrative for this game? 
 * What aspect of the game do you find the most interesting? 
-* What there any option you wanted to do that you could not?
+* Was there any option you wanted to do that you could not?
 * What kind of task would you enjoy doing in this type of environment?
-* How was your overall feeling when playing this game?
+* How did you feel when you were playing this game?
 
 
 
