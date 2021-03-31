@@ -13,11 +13,6 @@ The game has a similar task to my first and second prototype. However, the stori
 * A mute/unmute toggle button
 * Respawn mechanic
 
-## Features to implement
-* Add a prize or when the player collects all the rocks, let them know the game ends there.
-* Add Levels (more obstacle or harder to reach)
-* Option to increase the player's speed
-
 ## Questions for play tester:
 * What is your first impression of the game?
 * How difficult is the game? 
@@ -28,6 +23,18 @@ The game has a similar task to my first and second prototype. However, the stori
 * How did you feel when you were playing this game?
 
 Background music: www.youtube.com/watch?v=3u43yUcB8uY&ab_channel=Prod.Riddiman
+
+# Iteration 1 - U P D A T E
+
+## Implemented Features
+*Added a main menu screen
+*Added moving iceberg platforms (removed the fences)
+
+## Features to implement
+* Add a prize or when the player collects all the rocks, let them know the game ends there.
+* Add decorations to icebergs
+* Add Penguins to save (next level?)
+* When score reaches 10 --> next level (with other material to pick up and difficulty increases)
 
 ***
 
