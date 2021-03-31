@@ -26,9 +26,9 @@ Background music: www.youtube.com/watch?v=3u43yUcB8uY&ab_channel=Prod.Riddiman
 
 # Iteration 1 - U P D A T E
 
-## Implemented Features
-*Added a main menu screen
-*Added moving iceberg platforms (removed the fences)
+## Implemented Features N E W
+* Added a main menu screen.
+* Added moving iceberg platforms (removed the fences).
 
 ## Features to implement
 * Add a prize or when the player collects all the rocks, let them know the game ends there.
