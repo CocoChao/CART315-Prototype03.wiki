@@ -36,6 +36,14 @@ Background music: www.youtube.com/watch?v=3u43yUcB8uY&ab_channel=Prod.Riddiman
 * Add Penguins to save (next level?)
 * When score reaches 10 --> next level (with other material to pick up and difficulty increases)
 
+## Question for play testers (N E W ):
+- What is your first impression of the game?
+- How difficult were the tasks in the game?
+- What aspect of the game do you find the most interesting?
+- Was there any option you wanted to do that you could not?
+- Did you have any issues moving around the environment?
+- Did adding more UI features enhanced your playing experience?
+
 ***
 
 _**Notes from the Play tests 3**_
