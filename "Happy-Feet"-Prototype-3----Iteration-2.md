@@ -1,8 +1,6 @@
 
 # Prototype 3 - Iteration 2 
 
-
-
 ## Implemented Features (N E W)
 * Added a Snow Particle System.
 * Added more game objects to differentiate each iceberg.
@@ -12,7 +10,7 @@
 
 ## Features to implement
 * Add sound effect whenever a rock is collected.
-* Add a smooth transition between scenes (Fade in/out).
+* Add a smooth transition between scenes (Fade in/out) and continue playing the background music on the second scene.
 * Add Text Bubble when player clicks on other animals in the game.
 
 ## Question for play testers (N E W ):
