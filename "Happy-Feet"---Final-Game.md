@@ -17,3 +17,4 @@
 
 - Final Game Link: https://eloracchao-k.itch.io/happy-feet-final-game-cart315
 - Background music: www.youtube.com/watch?v=3u43yUcB8uY&ab_channel=Prod.Riddiman
+- The 3D animal models come from Paint3D Microsoft program and the other prefabs are from the asset store
