@@ -13,5 +13,7 @@
 * Add a smooth transition between scenes (Fade in/out) and continue playing the background music on the second scene.
 * Add Text Bubble when player clicks on other animals in the game.
 
+***
+
 - Final Game Link: https://eloracchao-k.itch.io/happy-feet-final-game-cart315
 - Background music: www.youtube.com/watch?v=3u43yUcB8uY&ab_channel=Prod.Riddiman
